@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: rgb(89, 90, 106);
+    color: white;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    background-color: rgb(69, 64, 64);
+    padding: 30px 25px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 700px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+/* Heading */
+h1 {
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* User Input Section */
+.user-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+}
+
+.user-input-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+#user-input {
+    width: 70%;
+    padding: 0.5rem;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    transition: box-shadow 0.3s;
+}
+
+#user-input:focus {
+    box-shadow: 0 0 5px #299f5d;
+}
+
+#search-btn {
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    border: none;
+    background-color: #299f5d;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+#search-btn:hover {
+    transform: scale(1.05);
+    background-color: #238a4f;
+}
+
+/* Progress Circles */
+.progress {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid #299f5d;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    font-weight: 700;
+    background: conic-gradient(#299f5d var(--progress-degree, 0%), #283a2e 0%);
+    flex-direction: column;
+    box-shadow: 0 0 10px rgba(41, 159, 93, 0.3);
+    transition: transform 0.3s;
+}
+
+.circle:hover {
+    transform: scale(1.08);
+}
+
+.circle p {
+    font-size: 0.85rem;
+    margin-top: 4px;
+    color: #ddd;
+}
+
+/* Stats Cards */
+.stats-cards {
+    margin-top: 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.card {
+    background-color: rgb(230, 146, 44);
+    width: 45%;
+    max-width: 280px;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 1rem;
+    min-height: 4rem;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+h4 {
+    font-size: 1rem;
+    margin-bottom: 0.4rem;
+}
